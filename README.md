@@ -13,6 +13,17 @@ I develop software products at the intersection of applied artificial intelligen
 
 I approach projects through modular architecture, clear interfaces, testable components, documentation and iterative delivery. My MSc research explored NLP and BERT-based intent classification for an AI-powered customer support chatbot.
 
+## Engineering case studies
+
+Explore the [public technical portfolio](https://github.com/mustafakamal88/mustafakamal88/tree/main/case-studies) for architecture diagrams, design trade-offs, validation evidence and project maturity.
+
+| Case study | Engineering focus |
+| --- | --- |
+| [Ceyrix — Dependable AI execution foundation](https://github.com/mustafakamal88/mustafakamal88/blob/main/case-studies/ceyrix-ai-platform.md) | Secure execution, Go, durable state and architecture governance |
+| [TrendCortex — Backend-driven workflow automation](https://github.com/mustafakamal88/mustafakamal88/blob/main/case-studies/trendcortex-workflow-automation.md) | API design, workflow state, PostgreSQL and full-stack development |
+| [LevelMate — Cross-platform mobile engineering](https://github.com/mustafakamal88/mustafakamal88/blob/main/case-studies/levelmate-cross-platform.md) | Shared architecture, native integration and cross-platform testing |
+| [AURIX — Event-driven observability prototype](https://github.com/mustafakamal88/mustafakamal88/blob/main/case-studies/aurix-event-driven-systems.md) | Event processing, simulation, persistence and reliability |
+
 ## Selected public repositories
 
 | Project | Engineering focus | Technologies |
@@ -27,12 +38,12 @@ These repositories illustrate engineering approaches and work in progress; they 
 
 | Project | Scope |
 | --- | --- |
-| **Ceyrix — Intelligent AI Platform** | Foundational architecture, secure execution and persistent state; developing toward LLM integration, agent orchestration and persistent memory. |
+| **Ceyrix — Intelligent AI Platform** | Local Go foundation; secure execution and durable state increment under review. LLM integration, agent orchestration and persistent memory are roadmap work. |
 | **LevelMate** | Cross-platform Android and iOS utility application using Kotlin Multiplatform, shared Compose UI, device sensors and automated testing. |
 | **Staarvia** | Driving education platform in development, combining Go services, PostgreSQL, Next.js and native mobile applications. |
 | **CeyrixFlow** | Real-time data platform in development, focusing on WebSocket streams, data processing, order-book reconciliation and visualisation. |
 
-Not all company repositories are publicly accessible. Public demonstrations and technical case studies will be added as they become available.
+Company source repositories remain private. The public case studies above describe engineering decisions and evidence without publishing proprietary source.
 
 ## Technical focus
 
