@@ -1,91 +1,64 @@
-# Hi, I’m Mustafa Kamal 👋
+# Mustafa Kamal
 
-<div align="left">
+**Software Engineer · Applied AI & LLM Integration · Full-Stack Development · Software Architecture**
 
-**Full-Stack Software Engineer** · **Trading Automation Developer** · **6+ years experience**  
-Based in the UK · Working globally
+Founder & Software Engineer at **Ceyrix Limited** | MSc Computing, Edinburgh Napier University  
+Based in Edinburgh, United Kingdom · Open to software engineering and applied AI opportunities in Norway
 
-</div>
+[LinkedIn](https://www.linkedin.com/in/mustafakml/) · [Email](mailto:hello@ceyrix.co.uk) · [Ceyrix](https://ceyrix.co.uk)
 
-<p>
-  <a href="mailto:hello@ceyrix.co.uk">
-    <img alt="Email" src="https://img.shields.io/badge/Email-m.sadaat88%40gmail.com-0ea5e9?style=flat&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/mksadaat">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-mksadaat-0077B5?style=flat&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://medium.com/@m.sadaat88">
-    <img alt="Medium" src="https://img.shields.io/badge/Medium-%40m.sadaat88-12100E?style=flat&logo=medium&logoColor=white" />
-  </a>
-  <a href="https://stackoverflow.com/users/11336765/m-k">
-    <img alt="Stack Overflow" src="https://img.shields.io/badge/Stack%20Overflow-m--k-FE7A16?style=flat&logo=stack-overflow&logoColor=white" />
-  </a>
-  <a href="https://github.com/mustafakamal88">
-    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-mustafakamal88-181717?style=flat&logo=github&logoColor=white" />
-  </a>
-</p>
+## About
 
----
+I develop software products at the intersection of applied artificial intelligence, full-stack engineering and real-time systems. My work spans AI agent platforms, backend services, cross-platform mobile applications and data-driven products.
 
-## About Me
+I approach projects through modular architecture, clear interfaces, testable components, documentation and iterative delivery. My MSc research explored NLP and BERT-based intent classification for an AI-powered customer support chatbot.
 
-💻 I build **high-performance** applications across **web, mobile, and cloud**.  
-📈 I also develop **trading automation** and **market tooling** with a focus on reliability and low-latency execution.  
-🧠 Big on **clean code**, **scalable architecture**, and **systems that don’t break in production**.
+## Selected public repositories
 
----
+| Project | Engineering focus | Technologies |
+| --- | --- | --- |
+| [TrendCortex / Reels Automation](https://github.com/mustafakamal88/Reel_Automation) | Workflow automation, backend-driven pipeline state, provider integrations and browser smoke testing | Go, PostgreSQL, React, TypeScript, Playwright |
+| [TradeMetriks](https://github.com/mustafakamal88/trade-metriks) | Trading journal and analytics platform under development; marketing foundation built using vertical slice architecture | React, TypeScript |
+| [AURIX — earlier prototype](https://github.com/mustafakamal88/AURIX-old) | Local market-data bridge, event processing, deterministic risk controls, paper-trading simulation and replay tooling | Python, MT5 integration |
 
-## 🚀 What I Do
+These repositories illustrate engineering approaches and work in progress; they are not presented as fully deployed production services.
 
-### 📱 Mobile & Cross-Platform
-- Android (Kotlin, Java)
-- Kotlin Multiplatform (KMP)
-- Jetpack Compose
+## Current product engineering at Ceyrix
 
-### 🌐 Web
-- ReactJS, Next.js
-- HTML5, CSS3
-- JavaScript (ES6+)
+| Project | Scope |
+| --- | --- |
+| **Ceyrix — Intelligent AI Platform** | Foundational architecture, secure execution and persistent state; developing toward LLM integration, agent orchestration and persistent memory. |
+| **LevelMate** | Cross-platform Android and iOS utility application using Kotlin Multiplatform, shared Compose UI, device sensors and automated testing. |
+| **Staarvia** | Driving education platform in development, combining Go services, PostgreSQL, Next.js and native mobile applications. |
+| **CeyrixFlow** | Real-time data platform in development, focusing on WebSocket streams, data processing, order-book reconciliation and visualisation. |
 
-### 🧩 Backend & APIs
-- ASP.NET Core MVC
-- Firebase
-- MongoDB, MySQL, SQLite
+Not all company repositories are publicly accessible. Public demonstrations and technical case studies will be added as they become available.
 
-### 📊 Trading Automation
-- NinjaTrader (C#)
-- Pine Script v6
-- Broker APIs: Binance, Tradovate, Interactive Brokers
+## Technical focus
 
-### ☁️ Cloud & DevOps
-- Docker
-- GitHub Actions
-- AWS
-- Vercel
+| Domain | Technologies & practices |
+| --- | --- |
+| Applied AI | Python, LLM integration, AI agents, NLP, BERT, intelligent automation |
+| Backend | Go, REST APIs, WebSockets, event-driven systems |
+| Frontend | TypeScript, JavaScript, React, Next.js |
+| Mobile | Kotlin, Kotlin Multiplatform, Jetpack Compose, Swift, Android, iOS |
+| Data | PostgreSQL, MySQL, SQLite |
+| Engineering | Git, GitHub Actions, CI/CD, Docker, automated testing, software documentation, modular architecture |
 
-### ✅ Engineering Practices
-- Clean Architecture, SOLID
-- Agile/Scrum, SDLC
-- Testing/QA mindset
+## Education
+
+- **MSc Computing** — Edinburgh Napier University, United Kingdom (2023–2024)  
+  Dissertation: AI-powered customer support chatbot using NLP and BERT-based intent classification.
+- **BSc Computer Science** — University of Agriculture, Peshawar, Pakistan (2014–2017)  
+  Institute of Business and Management Sciences (IBMS). Undergraduate project: computer vision and OCR-based Android application.
+
+## Current interests
+
+- Applied AI, autonomous agents and dependable LLM-powered systems
+- Full-stack architecture and scalable, maintainable software
+- Real-time data pipelines, testing and observability
+- Engineering opportunities and technical collaboration in Norway
 
 ---
 
-## 🎯 Current Focus (2025–2026)
-- Building **SaaS trading analytics tools**
-- Cross-platform mobile apps using **Kotlin Multiplatform**
-- **Low-latency** market data pipelines & automated strategies
-
----
-
-## 🎓 Education
-- **MSc Computer Science** — Edinburgh Napier University (2024)  
-- **BSc Computer Science** — University of Agriculture Peshawar (IBMS) (2017)
-
----
-
-💡 *“Great software is built at the intersection of creativity, logic, and execution.”*
-
-
-## 📈 GitHub Insights
-
-
+**Contact:** [hello@ceyrix.co.uk](mailto:hello@ceyrix.co.uk) · [LinkedIn](https://www.linkedin.com/in/mustafakml/)
